@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T23:15:38.323Z",
+  "generatedAt": "2026-11-22T23:56:10.519Z",
   "source": "한국관광공사 TourAPI",
   "sourceUrl": "https://www.data.go.kr/data/15101578/openapi.do",
   "places": [
@@ -71,7 +71,7 @@
         "homepage": "",
         "contentId": "2736048",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250904135456"
       }
     },
@@ -143,7 +143,7 @@
         "homepage": "",
         "contentId": "2733412",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250904133706"
       }
     },
@@ -215,7 +215,7 @@
         "homepage": "",
         "contentId": "3012716",
         "contentTypeId": "14",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20251023143000"
       }
     },
@@ -285,7 +285,7 @@
         "homepage": "",
         "contentId": "2869782",
         "contentTypeId": "39",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250113133215"
       }
     },
@@ -357,7 +357,7 @@
         "homepage": "",
         "contentId": "2757822",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250318193142"
       }
     },
@@ -428,80 +428,8 @@
         "homepage": "",
         "contentId": "3080852",
         "contentTypeId": "14",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20251103113539"
-      }
-    },
-    {
-      "id": "tour-2748983",
-      "contentId": "2748983",
-      "contentTypeId": "12",
-      "name": "서울대공원 산림욕장",
-      "category": "야외 공원",
-      "region": "경기도 과천시",
-      "address": "경기도 과천시 막계동 산111-4",
-      "phone": "서울대공원 조경과 02-500-7541",
-      "latitude": 37.4252518729,
-      "longitude": 127.0156160762,
-      "distanceKm": 14.8,
-      "indoorOutdoor": "outdoor",
-      "cost": "paid",
-      "ageBand": "3-12세",
-      "ageMin": 3,
-      "ageMax": 12,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 3,
-          "maxAge": 12,
-          "label": "나들이톡 권장 3-12세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "자연",
-        "산책",
-        "야외놀이"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/81/3537381_image2_1.jpg",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "[춘추절기(3월~4월 / 9월~10월)] 09:00~18:00 (입장마감 17:00) [하절기(5월~8월)] 09:00~19:00 (입장마감 18:00) [동절기(11월~2월)] 09:00~17:00 (입장마감 16:00) ※ 기상상황에 따라 출입이 통제될 수 있음",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "서울대공원 산림욕장 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "가능",
-        "stroller": "공식 사이트 확인",
-        "nursing": "공식 사이트 확인",
-        "food": "연중무휴"
-      },
-      "tips": [
-        "방문 전 운영시간 확인",
-        "휴무: 연중무휴",
-        "주차 정보 확인 가능"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 55,
-      "mapY": 65,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2748983",
-        "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
-        "modifiedAt": "20250915183939"
       }
     },
     {
@@ -571,7 +499,7 @@
         "homepage": "",
         "contentId": "775883",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250319192533"
       }
     },
@@ -644,7 +572,7 @@
         "homepage": "",
         "contentId": "2747797",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250730133742"
       }
     },
@@ -716,80 +644,8 @@
         "homepage": "",
         "contentId": "2609813",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250325152527"
-      }
-    },
-    {
-      "id": "tour-2732181",
-      "contentId": "2732181",
-      "contentTypeId": "12",
-      "name": "용인중앙공원",
-      "category": "야외 공원",
-      "region": "경기도 용인시",
-      "address": "경기도 용인시 처인구 백옥대로1081번길 5-2 (김량장동)",
-      "phone": "용인시청 푸른공원사업소 동부공원관리과 031-6193-9072",
-      "latitude": 37.231763859,
-      "longitude": 127.2083984695,
-      "distanceKm": 42.1,
-      "indoorOutdoor": "outdoor",
-      "cost": "paid",
-      "ageBand": "3-12세",
-      "ageMin": 3,
-      "ageMax": 12,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 3,
-          "maxAge": 12,
-          "label": "나들이톡 권장 3-12세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "자연",
-        "산책",
-        "야외놀이"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/86/3559786_image2_1.jpg",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "상시 개방",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "용인중앙공원 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "가능",
-        "stroller": "공식 사이트 확인",
-        "nursing": "공식 사이트 확인",
-        "food": "연중무휴"
-      },
-      "tips": [
-        "방문 전 운영시간 확인",
-        "휴무: 연중무휴",
-        "주차 정보 확인 가능"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 81,
-      "mapY": 100,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2732181",
-        "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
-        "modifiedAt": "20251103173332"
       }
     },
     {
@@ -858,7 +714,7 @@
         "homepage": "",
         "contentId": "2738718",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250513155541"
       }
     },
@@ -930,7 +786,7 @@
         "homepage": "",
         "contentId": "2732148",
         "contentTypeId": "14",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250108142426"
       }
     },
@@ -1000,7 +856,7 @@
         "homepage": "",
         "contentId": "2768107",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20251117162304"
       }
     },
@@ -1070,78 +926,8 @@
         "homepage": "",
         "contentId": "2961651",
         "contentTypeId": "25",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20230510193522"
-      }
-    },
-    {
-      "id": "tour-2755756",
-      "contentId": "2755756",
-      "contentTypeId": "28",
-      "name": "명성가족캠핑촌",
-      "category": "가족 나들이",
-      "region": "인천광역시 옹진군",
-      "address": "인천광역시 옹진군 영흥면 영흥로722번길 43",
-      "phone": "확인 필요",
-      "latitude": 37.273095758,
-      "longitude": 126.4563739778,
-      "distanceKm": 47.3,
-      "indoorOutdoor": "indoor",
-      "cost": "paid",
-      "ageBand": "3-12세",
-      "ageMin": 3,
-      "ageMax": 12,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 3,
-          "maxAge": 12,
-          "label": "나들이톡 권장 3-12세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "체험",
-        "휴식",
-        "관찰"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/29/2756529_image2_1.JPG",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "운영 시간 공식 사이트 확인",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "명성가족캠핑촌 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "공식 사이트 확인",
-        "stroller": "공식 사이트 확인",
-        "nursing": "공식 사이트 확인",
-        "food": "공식 사이트 확인"
-      },
-      "tips": [
-        "방문 전 운영시간 확인"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 0,
-      "mapY": 95,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2755756",
-        "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
-        "modifiedAt": "20251106143231"
       }
     },
     {
@@ -1210,7 +996,7 @@
         "homepage": "",
         "contentId": "2604100",
         "contentTypeId": "32",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20241127114936"
       }
     },
@@ -1281,7 +1067,7 @@
         "homepage": "",
         "contentId": "3456435",
         "contentTypeId": "12",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250724140144"
       }
     },
@@ -1351,7 +1137,7 @@
         "homepage": "",
         "contentId": "2726664",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250410104809"
       }
     },
@@ -1421,7 +1207,7 @@
         "homepage": "",
         "contentId": "2752054",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250819092142"
       }
     },
@@ -1491,7 +1277,7 @@
         "homepage": "",
         "contentId": "2738781",
         "contentTypeId": "28",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250808102658"
       }
     },
@@ -1563,7 +1349,7 @@
         "homepage": "",
         "contentId": "2767868",
         "contentTypeId": "14",
-        "fetchedAt": "2026-11-15T23:15:38.323Z",
+        "fetchedAt": "2026-11-22T23:56:10.519Z",
         "modifiedAt": "20250327152652"
       }
     }
