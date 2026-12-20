@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T08:22:49.765Z",
+  "generatedAt": "2026-12-20T22:00:36.707Z",
   "source": "한국관광공사 TourAPI",
   "sourceUrl": "https://www.data.go.kr/data/15101578/openapi.do",
   "places": [
@@ -71,7 +71,7 @@
         "homepage": "",
         "contentId": "2736048",
         "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250904135456"
       }
     },
@@ -143,7 +143,7 @@
         "homepage": "",
         "contentId": "2733412",
         "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250904133706"
       }
     },
@@ -215,80 +215,8 @@
         "homepage": "",
         "contentId": "3012716",
         "contentTypeId": "14",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20251023143000"
-      }
-    },
-    {
-      "id": "tour-2757822",
-      "contentId": "2757822",
-      "contentTypeId": "12",
-      "name": "응봉체육공원",
-      "category": "야외 공원",
-      "region": "서울특별시 성동구",
-      "address": "서울특별시 성동구 응봉동",
-      "phone": "성동구도시관리공단 02-2204-7676",
-      "latitude": 37.5519542217,
-      "longitude": 127.0374160667,
-      "distanceKm": 13.2,
-      "indoorOutdoor": "outdoor",
-      "cost": "paid",
-      "ageBand": "3-12세",
-      "ageMin": 3,
-      "ageMax": 12,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 3,
-          "maxAge": 12,
-          "label": "나들이톡 권장 3-12세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "자연",
-        "산책",
-        "야외놀이"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/53/3455553_image2_1.JPG",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "06:00~22:00",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "응봉체육공원 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "가능",
-        "stroller": "없음",
-        "nursing": "공식 사이트 확인",
-        "food": "1월 1일 / 설·추석 연휴"
-      },
-      "tips": [
-        "방문 전 운영시간 확인",
-        "휴무: 1월 1일 / 설·추석 연휴",
-        "주차 정보 확인 가능"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 58,
-      "mapY": 40,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2757822",
-        "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
-        "modifiedAt": "20250318193142"
       }
     },
     {
@@ -358,7 +286,7 @@
         "homepage": "",
         "contentId": "3080852",
         "contentTypeId": "14",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20251103113539"
       }
     },
@@ -429,153 +357,8 @@
         "homepage": "",
         "contentId": "775883",
         "contentTypeId": "28",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250319192533"
-      }
-    },
-    {
-      "id": "tour-2747797",
-      "contentId": "2747797",
-      "contentTypeId": "12",
-      "name": "온동물체험농장",
-      "category": "가족 나들이",
-      "region": "경기도 시흥시",
-      "address": "경기도 시흥시 다지골길 31 (방산동)",
-      "phone": "0507-1350-1011",
-      "latitude": 37.4146513981,
-      "longitude": 126.7639670544,
-      "distanceKm": 16.2,
-      "indoorOutdoor": "indoor",
-      "cost": "paid",
-      "ageBand": "4-10세",
-      "ageMin": 4,
-      "ageMax": 10,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 4,
-          "maxAge": 10,
-          "label": "나들이톡 권장 4-10세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "체험",
-        "휴식",
-        "관찰",
-        "동물"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/57/3514757_image2_1.jpg",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "토요일~일요일 10:00~18:00",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "온동물체험농장 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "가능",
-        "stroller": "공식 사이트 확인",
-        "nursing": "공식 사이트 확인",
-        "food": "매주 월요일~금요일"
-      },
-      "tips": [
-        "방문 전 운영시간 확인",
-        "휴무: 매주 월요일~금요일",
-        "주차 정보 확인 가능"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 22,
-      "mapY": 67,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2747797",
-        "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
-        "modifiedAt": "20250730133742"
-      }
-    },
-    {
-      "id": "tour-2609813",
-      "contentId": "2609813",
-      "contentTypeId": "12",
-      "name": "파주 율곡습지공원",
-      "category": "야외 공원",
-      "region": "경기도 파주시",
-      "address": "경기도 파주시 파평면 율곡리 190-1",
-      "phone": "파주시청 도시관리과 031-940-5383",
-      "latitude": 37.8895442219,
-      "longitude": 126.8135741287,
-      "distanceKm": 42,
-      "indoorOutdoor": "outdoor",
-      "cost": "paid",
-      "ageBand": "3-12세",
-      "ageMin": 3,
-      "ageMax": 12,
-      "agePolicy": {
-        "admission": {
-          "minAge": 0,
-          "maxAge": null,
-          "label": "공식 연령 제한은 방문 전 확인 필요"
-        },
-        "facility": {
-          "minAge": 3,
-          "maxAge": 12,
-          "label": "나들이톡 권장 3-12세"
-        },
-        "discounts": []
-      },
-      "interests": [
-        "자연",
-        "산책",
-        "야외놀이"
-      ],
-      "image": "https://tong.visitkorea.or.kr/cms/resource/36/3383136_image2_1.JPG",
-      "imageCredit": "한국관광공사 TourAPI",
-      "rating": null,
-      "hours": "상시 개방",
-      "price": "요금 공식 사이트 확인",
-      "priceRange": {
-        "min": 0,
-        "max": 0,
-        "label": "요금 확인 필요"
-      },
-      "description": "파주 율곡습지공원 공식 관광 정보입니다.",
-      "facilities": {
-        "parking": "가능",
-        "stroller": "없음",
-        "nursing": "공식 사이트 확인",
-        "food": "연중무휴"
-      },
-      "tips": [
-        "방문 전 운영시간 확인",
-        "휴무: 연중무휴",
-        "주차 정보 확인 가능"
-      ],
-      "crowd": "확인 필요",
-      "talkActive": 0,
-      "favoriteCount": 0,
-      "mapX": 28,
-      "mapY": 0,
-      "dataSource": {
-        "provider": "한국관광공사 TourAPI",
-        "url": "https://www.data.go.kr/data/15101578/openapi.do",
-        "homepage": "",
-        "contentId": "2609813",
-        "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
-        "modifiedAt": "20250325152527"
       }
     },
     {
@@ -644,7 +427,7 @@
         "homepage": "",
         "contentId": "2738718",
         "contentTypeId": "28",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250513155541"
       }
     },
@@ -714,7 +497,7 @@
         "homepage": "",
         "contentId": "2961651",
         "contentTypeId": "25",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20230510193522"
       }
     },
@@ -785,7 +568,7 @@
         "homepage": "",
         "contentId": "3456435",
         "contentTypeId": "12",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250724140144"
       }
     },
@@ -855,7 +638,7 @@
         "homepage": "",
         "contentId": "2726664",
         "contentTypeId": "28",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250410104809"
       }
     },
@@ -925,7 +708,7 @@
         "homepage": "",
         "contentId": "2738781",
         "contentTypeId": "28",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250808102658"
       }
     },
@@ -997,7 +780,7 @@
         "homepage": "",
         "contentId": "2767868",
         "contentTypeId": "14",
-        "fetchedAt": "2026-12-14T08:22:49.765Z",
+        "fetchedAt": "2026-12-20T22:00:36.707Z",
         "modifiedAt": "20250327152652"
       }
     }

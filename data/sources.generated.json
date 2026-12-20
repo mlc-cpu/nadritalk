@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T08:22:49.765Z",
+  "generatedAt": "2026-12-20T22:00:36.707Z",
   "sources": [
     {
       "provider": "한국관광공사 TourAPI",
       "url": "https://www.data.go.kr/data/15101578/openapi.do",
       "status": "ok",
-      "count": 14,
+      "count": 11,
       "areaCodes": [
         "1",
         "31",
